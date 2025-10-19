@@ -1,0 +1,30 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>DB2-E1 Inferencia</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>DB2-E1 · Clasificación (5 clases) + Desconocido</h1>
+    <section id="status">
+      <button id="btnStatus">Refrescar estado</button>
+      <pre id="statusOut">...</pre>
+    </section>
+
+    <section id="predict">
+      <div class="row">
+        <button id="btnLoadSubjects">Cargar sujetos test</button>
+        <select id="selSubject"></select>
+        <button id="btnPredict">Predecir</button>
+      </div>
+      <pre id="predOut">...</pre>
+      <canvas id="chart" width="800" height="300"></canvas>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
